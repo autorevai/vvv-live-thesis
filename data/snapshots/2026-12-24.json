@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-24",
+  "recorded_at": "2026-12-24T06:07:30.566Z",
+  "vvv_price": 32.39,
+  "vvv_circulating": 49949478.816075996,
+  "vvv_total_supply": 81388866.60410641,
+  "vvv_free_float": 17873547.367013797,
+  "vvv_free_float_cap": 578924199.2175769,
+  "vvv_staked_plus_locked": 32075931.4490622,
+  "vvv_burned": 34036539.13948509,
+  "vvv_total_supply_onchain": 115425405.74359149,
+  "diem_supply": 37320.777971047464,
+  "vvv_market_cap": 1610233412.9462023,
+  "tao_market_cap": 2011978147.0442097,
+  "near_market_cap": 2922867396.461876,
+  "zec_market_cap": 12397217340.20033,
+  "venice_arr": null,
+  "venice_users": null,
+  "api_calls_day": null,
+  "tokens_processed_month": null
+}
